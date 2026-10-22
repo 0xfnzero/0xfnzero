@@ -1,8 +1,29 @@
-# Fnzero Community
+<div align="center">
+    <h1>Fnzero Community</h1>
+    <h3><em>Open-source SDKs, infrastructure and developer tools</em></h3>
+</div>
 
-[中文](./README_CN.md) | [English](./README.md) | [Website](https://fnzero.dev/) | [Telegram](https://t.me/fnzero_group) | [Discord](https://discord.gg/vuazbGkqQE)
+<p align="center">
+    <strong>Open-source team building Solana, BSC, and Robinhood Chain trading infrastructure, DEX event parsers, real-time data streams, wallets, AI developer tools, and apps.</strong>
+</p>
 
-Open-source team building Solana, BSC, and Robinhood Chain trading infrastructure, DEX event parsers, real-time data streams, wallets, AI developer tools, and apps.
+<p align="center">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
+    <a href="https://github.com/0xfnzero/0xfnzero"><img src="https://img.shields.io/github/stars/0xfnzero/0xfnzero?style=social" alt="GitHub stars"></a>
+    <a href="https://github.com/0xfnzero/0xfnzero/network"><img src="https://img.shields.io/github/forks/0xfnzero/0xfnzero?style=social" alt="GitHub forks"></a>
+</p>
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Open_Source-2EA44F?style=for-the-badge" alt="Open Source">
+</p>
+
+<p align="center">
+    <a href="https://github.com/0xfnzero/0xfnzero/blob/main/README_CN.md">中文</a> |
+    <a href="https://github.com/0xfnzero/0xfnzero/blob/main/README.md">English</a> |
+    <a href="https://fnzero.dev/">Website</a> |
+    <a href="https://t.me/fnzero_group">Telegram</a> |
+    <a href="https://discord.gg/vuazbGkqQE">Discord</a>
+</p>
 
 ## Focus Areas
 
